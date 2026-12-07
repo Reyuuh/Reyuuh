@@ -1,12 +1,12 @@
-## Hi, I'm Inti 👋
+## Hi, I'm Inti!
 
-Fullstack web developer based in Stockholm. I build complete web platforms in JavaScript and TypeScript — from database design and REST APIs to frontend and deployment.
+Fullstack web developer based in Stockholm. I build complete web platforms in JavaScript and TypeScript — from database design and REST APIs to frontend and deployment. I also work with PHP and Python.
 
-Most recently I spent nine months as the sole developer for a games studio's web platform, where I built an e-commerce solution with Stripe payments, a role-based admin portal, and a community forum.
+During my nine-month internship at a games studio, I worked with one other developer to take over and extend the company's web platform — building an e-commerce solution with Stripe payments, a role-based admin portal, and a community forum.
 
 **Currently open to junior fullstack roles in Stockholm.**
 
-📫 [LinkedIn](https://linkedin.com/in/inti-rodrigo) · intirey4@gmail.com
+🌐 [Portfolio](https://portfolio-sepia-seven-85.vercel.app/) · 📄 [CV](https://docs.google.com/document/d/e/2PACX-1vS4jVCr3B8KEQo2l_JllNYJkkuEF5CDgML9s1UsRnkQsqrN525yQvOqV5q5C5D5rFqySKH_QG1pJ4D_/pub) · 💼 [LinkedIn](https://linkedin.com/in/inti-rodrigo) · 📫 inti.rodriguez.dev@gmail.com
 
 ---
 
@@ -31,6 +31,7 @@ Most recently I spent nine months as the sole developer for a games studio's web
 ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101)
 ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
 **Tools & Deployment**
 
