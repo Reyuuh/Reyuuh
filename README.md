@@ -2,7 +2,7 @@
 
 Fullstack web developer based in Stockholm. I build complete web platforms in JavaScript and TypeScript — from database design and REST APIs to frontend and deployment. I also work with PHP and Python.
 
-During my nine-month internship at a games studio, I worked with one other developer to take over and extend the company's web platform and building an e-commerce solution with Stripe payments, a role-based admin portal, and a community forum.
+During my nine-month internship at a games studio, I worked with one other developer to take over and extend the company's web platform building an e-commerce solution with Stripe payments and role-based admin portal.
 
 **Currently open to junior fullstack roles in Stockholm.**
 
